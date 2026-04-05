@@ -1,0 +1,13 @@
+[run]
+zip_url = "https://registry.faa.gov/database/ReleasableAircraft.zip"
+output_dir = "./output"
+work_dir = "./.work"
+
+[filters]
+make = "CESSNA"
+model_keywords = ["172", "SKYHAWK"]
+registrant_type = "1"
+cutoff_date = "2011-12-31"
+states = ["OH", "IN", "KY", "TN", "FL", "GA", "SC", "NC"]
+valid_status_codes = ["V", "T", "M"]
+require_complete_address = true
